@@ -1,0 +1,153 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "productId": 1,
+      "name": "Wood Tea Table",
+      "price": "₹5000",
+      "discount": "10% offer",
+      "discription": "High quality mobile",
+      "image": "/images/woodtable.jpg"
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "name": "Wooden Bed",
+      "price": "₹17000",
+      "discount": "10% offer",
+      "discription": "High quality wooden bed",
+      "image": "/images/woodbed.jpg"
+    },
+    {
+      "id": 3,
+      "productId": 1,
+      "name": "Indoor Sofa",
+      "price": "₹7000",
+      "discount": "10% offer",
+      "discription": "High quality indoor sofa",
+      "image": "/images/indoorsofa.jpg"
+    },
+    {
+      "id": 4,
+      "productId": 2,
+      "name": "Pattu Lehenga",
+      "price": "₹2000",
+      "discount": "10% offer",
+      "discription": "Triditional pattu lehenga",
+      "image": "/images/pattulehenga.jpg"
+    },
+    {
+      "id": 5,
+      "productId": 2,
+      "name": "Saree",
+      "price": "₹2000",
+      "discount": "10% offer",
+      "discription": "Beatyful pattu saree",
+      "image": "/images/saree.jpg"
+    },
+    {
+      "id": 6,
+      "productId": 2,
+      "name": "₹Sudi",
+      "price": 1000,
+      "discount": "10% offer",
+      "discription": "Beatyful sudi",
+      "image": "/images/sudi.jpg"
+    },
+    {
+      "id": 7,
+      "productId": 3,
+      "name": "Headphone",
+      "price": "₹2000",
+      "discount": "10% offer",
+      "discription": "High quality wireless headphone",
+      "image": "/images/headpn.jpg"
+    },
+    {
+      "id": 8,
+      "productId": 3,
+      "name": "Laptop",
+      "price": "₹30000",
+      "discount": "20% offer",
+      "discription": "High quality mobile",
+      "image": "/images/laptop.jpg"
+    },
+    {
+      "id": 9,
+      "productId": 3,
+      "name": "Smart watch",
+      "price": "₹4000",
+      "discount": "20% offer",
+      "discription": "High quality watch",
+      "image": "/images/watch.jpg"
+    }
+  ],
+  "users": [
+    {
+      "name": "Gangadevi",
+      "email": "dganme993@gmail.com",
+      "password": "Gangadevi993",
+      "id": 1
+    },
+    {
+      "name": "ganga",
+      "email": "ganga452@gmail",
+      "password": "123456ABCabc",
+      "id": 2
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganme993@gmail.com",
+      "password": "Gangadevi93",
+      "id": 3
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganme993@gmail.com",
+      "password": "Gangadevi993",
+      "id": 4
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganme9993@gmail.com",
+      "password": "Gangadevi9993",
+      "id": 5
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganme93@gmail.com",
+      "password": "Gangadevi111",
+      "id": 6
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganm93@gmail.com",
+      "password": "Gangadevi12345",
+      "id": 7
+    },
+    {
+      "name": "Gangadevi",
+      "email": "ganme93@gmail.com",
+      "password": "Gangadevi1234567",
+      "id": 8
+    },
+    {
+      "name": "Gangadevi",
+      "email": "dganm93@gmail.com",
+      "password": "Gangadevi999999",
+      "id": 9
+    },
+    {
+      "name": "Gangadevi",
+      "email": "ddganme93@gmail.com",
+      "password": "Gangadevi00000",
+      "id": 10
+    },
+    {
+      "name": "Gangadevi",
+      "email": "danme93@gmail.com",
+      "password": "Gangadevi9090",
+      "id": 11
+    }
+  ]
+}
